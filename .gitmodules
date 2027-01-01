@@ -34,6 +34,10 @@
 	path = adfExplorer
 	url = https://github.com/pepijn-devries/adfExplorer
 	branch = master
+[submodule "amigasuite"]
+	path = amigasuite
+	url = https://github.com/pepijn-devries/amigasuite
+	branch = main
 [submodule "blosc"]
 	path = blosc
 	url = https://github.com/pepijn-devries/blosc
